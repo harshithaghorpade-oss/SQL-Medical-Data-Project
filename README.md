@@ -164,6 +164,3 @@ Example:
 
 🌐 GitHub: https://github.com/your-github-username
 
----
-
-## ⭐ If you found this project useful, feel free to star the repository!
